@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LO QUE DIBUJAN</title>
+<meta name="claude:search" content="Página de portfolio minimalista de un videomapping interactivo con dibujos reales de niños proyectados sobre la pared y el armario de un aula. La portada está a oscuras y el cursor funciona como una linterna que descubre los dibujos, igual que la mano del público en la obra. Fondo negro, tipografía mínima y un único acento amarillo; es un caso de estudio o project page.">
+<meta name="author" content="Alejandro Osuna Pacheco">
+<meta name="description" content="LO QUE DIBUJAN: videomapping interactivo de Alejandro Osuna Pacheco con dibujos reales de niños de Gaza, TouchDesigner, MediaPipe y Resolume Arena.">
+<link rel="canonical" href="https://aleosupa-wq.github.io/lo-que-dibujan/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aleosupa-wq.github.io/lo-que-dibujan/">
+<meta property="og:title" content="LO QUE DIBUJAN — Alejandro Osuna Pacheco">
+<meta property="og:description" content="Videomapping interactivo con dibujos reales de niños de Gaza. La mano del público ilumina, apaga fuegos y abre la historia de cada dibujo.">
+<meta property="og:image" content="https://aleosupa-wq.github.io/lo-que-dibujan/img/galeria.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: callada, de sala oscura; pocas palabras, mucho negro.
+   IDEA: la página es el aula con el proyector apagado; el cursor es la mano del público, una linterna que descubre los dibujos.
+   PICTURE: la galería final a pantalla completa, revelada solo bajo el círculo de luz.
+   COLOUR+TYPE: negro cálido, texto hueso, un solo punto amarillo; Inter Tight en dos pesos.
+   LAYOUT: portada a sangre, columna estrecha de texto, imágenes a ancho completo, todo alineado a un margen. */
+:root{color-scheme:dark;--bg:#0b0a09;--ink:#ece5d8;--mute:#7d756a;--pin:#f2c230;--line:#24201b}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0;margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 "Inter Tight",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;width:100%;height:auto}
+.m{padding-inline:max(6vw,20px)}
+.small{font-size:13px;color:var(--mute);letter-spacing:.01em}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--pin);vertical-align:middle;margin-right:10px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media print{@page{size:A4 landscape;margin:0}body{-webkit-print-color-adjust:exact;print-color-adjust:exact}.dark,.hint{display:none!important}.hero{height:210mm;min-height:0}.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,rgba(11,10,9,.9))}.hero .bot,.hero .top{z-index:3}.scene,.verbs,.sys{break-inside:avoid}.shots img{filter:none;opacity:1}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;height:100svh;min-height:520px;overflow:hidden;background:#000;cursor:none}
+.hero img{position:absolute;inset:0;height:100%;object-fit:cover}
+.dark{position:absolute;inset:0;background:var(--bg);--x:50%;--y:45%;--r:170px;
+  -webkit-mask:radial-gradient(circle at var(--x) var(--y),transparent 0,transparent calc(var(--r)*.55),#000 var(--r));
+          mask:radial-gradient(circle at var(--x) var(--y),transparent 0,transparent calc(var(--r)*.55),#000 var(--r))}
+.hero .top,.hero .bot{position:absolute;left:0;right:0;display:flex;justify-content:space-between;gap:20px;z-index:2;pointer-events:none}
+.hero .top{top:24px;flex-wrap:wrap}.hero .bot{bottom:28px;align-items:flex-end}
+.hero h1{font-weight:800;font-size:clamp(44px,8.5vw,124px);line-height:.92;letter-spacing:-.035em}
+.hint{transition:opacity .6s}
+@media (prefers-reduced-motion:reduce){.dark{-webkit-mask:none;mask:none;opacity:.55}}
+</style>
+<header class="hero" id="hero">
+  <img src="img/galeria.jpg" alt="Galería final proyectada: dibujos de niños de Gaza sobre el corcho, la pared, la repisa y las 24 puertas del armario">
+  <div class="dark" id="dark"></div>
+  <div class="top m small"><span><a href="../" style="color:inherit;text-decoration:none;pointer-events:auto">← Alejandro Osuna Pacheco</a></span><span><span class="dot"></span>Videomapping interactivo</span><span>Alejandro Osuna Pacheco · 2026</span></div>
+  <div class="bot m"><h1>Lo que<br>dibujan</h1><span class="small hint" id="hint">Mueve la luz</span></div>
+</header>
+
+<style>
+.lead{padding-block:clamp(80px,14vw,200px)}
+.lead p{font-size:clamp(22px,2.6vw,34px);line-height:1.3;letter-spacing:-.015em;max-width:24em;font-weight:500}
+.lead p span{color:var(--mute)}
+</style>
+<section class="lead m">
+  <p>Dibujos reales de niños de Gaza cobran vida sobre la pared de un aula. <span>No se proyecta ninguna palabra. Solo cuando alguien toca un dibujo con la mano, ese dibujo cuenta quién lo hizo.</span></p>
+</section>
+
+
+<style>
+.res{padding-bottom:clamp(80px,12vw,170px)}
+.res .intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px;margin-bottom:56px}
+.res .intro p{color:var(--mute);max-width:56ch;margin-bottom:1em}
+.res .intro p b{color:var(--ink);font-weight:500}
+.wallg{columns:4 220px;column-gap:16px}
+.card{break-inside:avoid;margin:0 0 16px;position:relative}
+.card img{border-radius:2px}
+.card figcaption{padding:10px 0 4px;font-size:14px}
+.card figcaption b{font-weight:500;display:block}
+.card figcaption span{color:var(--mute);display:block;margin-top:2px}
+.card figcaption b::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--pin);margin-right:8px;vertical-align:middle}
+.motifs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:72px;border-top:1px solid var(--line);padding-top:40px}
+.motifs h3{font-size:13px;font-weight:400;color:var(--mute);margin-bottom:14px}
+.motifs p{font-size:clamp(20px,2.2vw,28px);line-height:1.3;letter-spacing:-.015em;font-weight:500}
+.motifs .hope p{color:var(--pin)}
+.cut{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px;margin-top:72px;align-items:center}
+.cut p{color:var(--mute);max-width:46ch}
+.cut .pieces{display:flex;align-items:flex-end;justify-content:space-around;gap:20px;background:radial-gradient(ellipse at 50% 60%,#1d1813,var(--bg) 70%);padding:40px 20px;min-height:260px}
+.cut .pieces img{width:auto;max-height:200px;filter:drop-shadow(0 18px 18px rgba(0,0,0,.6))}
+.cut .pieces img:nth-child(1){max-height:120px;transform:rotate(-6deg)}
+.cut .pieces img:nth-child(2){max-height:90px}
+@media(max-width:760px){.res .intro,.cut,.motifs{grid-template-columns:minmax(0,1fr)}.cut .pieces img{max-height:130px}}
+</style>
+<section class="res m" id="investigacion">
+  <div class="intro">
+    <p class="small">Investigación</p>
+    <div>
+      <p><b>Todo parte de dibujos reales.</b> Reuní 40 dibujos hechos por niñas y niños de Gaza durante la guerra, publicados por Save the Children en «Voces de esperanza» y «Bombed Dreams» (2025), junto con lo que cada niño contó de su dibujo. Los nombres están cambiados u omitidos por la propia organización.</p>
+      <p>No hay ninguna imagen inventada ni generada: cada elemento que se mueve en la pared sale de uno de estos papeles, y cada historia que se abre en la proyección es la que acompañaba al dibujo.</p>
+    </div>
+  </div>
+  <div class="wallg">
+    <figure class="card"><img src="img/d/p_amal.jpg" alt="Dibujo de una casa con dos árboles frutales, un gato y nubes" loading="lazy"><figcaption><b>Amal, 10 años</b><span>Huyó del norte de Gaza. Sueña con volver a jugar en el jardín con su gato, bajo su manzano.</span></figcaption></figure>
+    <figure class="card"><img src="img/d/d_cantar.jpg" alt="Dibujo de una niña cantando en un escenario con el título Cry Dream" loading="lazy"><figcaption><b>Una niña de Gaza</b><span>«No soy pintora, soy compositora, y mi voz es muy bonita.»</span></figcaption></figure>
+    <figure class="card"><img src="img/d/p_qais.jpg" alt="Dibujo de una casa azul con tejado naranja" loading="lazy"><figcaption><b>Qais, 12 años</b><span>Dibujó su casa destruida: reconstruiremos la casa y plantaremos las flores de nuevo.</span></figcaption></figure>
+    <figure class="card"><img src="img/d/d_parque.jpg" alt="Dibujo de un parque destruido con columpios entre el humo" loading="lazy"><figcaption><b>Una niña o un niño de Gaza</b><span>Un parque destruido. Los columpios siguen ahí, entre el humo.</span></figcaption></figure>
+    <figure class="card"><img src="img/d/p_dana.jpg" alt="Dibujo de un prado con árbol, flores, niños jugando y un sol" loading="lazy"><figcaption><b>Dana, 13 años</b><span>Lucha contra el cáncer. Dibujó un lugar donde poder jugar en paz.</span></figcaption></figure>
+    <figure class="card"><img src="img/d/p_sara.jpg" alt="Dibujo de un puente entre dos orillas con casas, visto boca abajo" loading="lazy"><figcaption><b>Sara, 14 años</b><span>Lo tituló «Gaza al revés»: tengo la esperanza de que este puente se quede.</span></figcaption></figure>
+    <figure class="card"><img src="img/d/d_mar.jpg" alt="Dibujo de una casa, árboles con fruta y una barca de vela en el mar" loading="lazy"><figcaption><b>Una niña o un niño de Gaza</b><span>Su casa, árboles con fruta y una barca en el mar de Gaza.</span></figcaption></figure>
+    <figure class="card"><img src="img/d/p_yara.jpg" alt="Dibujo de personas en un campo de fútbol observadas por el mundo" loading="lazy"><figcaption><b>Yara, 13 años</b><span>Personas de Gaza en un campo de fútbol mientras el mundo mira. Espera que el mundo preste atención.</span></figcaption></figure>
+    <figure class="card"><img src="img/d/d_aguacola.jpg" alt="Dibujo de mujeres y niños haciendo cola con garrafas de agua" loading="lazy"><figcaption><b>Una niña o un niño de Gaza</b><span>La vida desplazada: la cola para conseguir agua.</span></figcaption></figure>
+    <figure class="card"><img src="img/d/d_medico.jpg" alt="Dibujo de un niño entre escombros que sueña con ser médico" loading="lazy"><figcaption><b>Una niña o un niño de Gaza</b><span>Entre los escombros, un niño sueña con ser médico.</span></figcaption></figure>
+  </div>
+  <div class="motifs">
+    <div><h3>Lo que se repite en los dibujos</h3><p>Helicópteros, drones, tanques, soldados, misiles, casas partidas, humo.</p></div>
+    <div class="hope"><h3>Y lo que desean</h3><p>Una casa entera, un jardín, el mar, jugar, cantar, ser médico o escritora.</p></div>
+  </div>
+  <div class="cut">
+    <div><p class="small" style="margin-bottom:12px">Del papel al recortable</p><p>Ese contraste es la obra. Recorté los elementos de los dibujos y los animé como recortables de papel, sin redibujarlos: el trazo del niño se conserva entero, con sus temblores y su color de lápiz.</p></div>
+    <div class="pieces"><img src="img/d/c_heli.png" alt="Helicóptero recortado de un dibujo infantil" loading="lazy"><img src="img/d/c_tanque.png" alt="Tanque recortado de un dibujo infantil" loading="lazy"><img src="img/d/m_soldado.png" alt="Soldado recortado de un dibujo infantil" loading="lazy"></div>
+  </div>
+</section>
+
+<style>
+.scene{margin-bottom:clamp(60px,9vw,140px)}
+.scene .cap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px;padding-top:18px}
+.scene .cap b{font-weight:500}
+.scene .cap span{color:var(--mute);max-width:46ch}
+@media(max-width:640px){.scene .cap{grid-template-columns:minmax(0,1fr);gap:4px}}
+</style>
+<section>
+  <figure class="scene"><img src="img/antes.jpg" alt="Barrio dibujado sobre la repisa con casas, árboles, nubes con cara y un sol" loading="lazy"><figcaption class="cap m"><b>Antes</b><span>El dibujo de Amal construye el barrio capa a capa: casas, árboles, nubes con cara.</span></figcaption></figure>
+  <figure class="scene"><img src="img/llegan.jpg" alt="Aula a oscuras con un helicóptero dibujado iluminando con su foco a soldados frente a un edificio" loading="lazy"><figcaption class="cap m"><b>Llegan</b><span>Se apaga la luz. Un helicóptero barre la pared con su foco. La pared se agujerea y detrás arde una ciudad.</span></figcaption></figure>
+  <figure class="scene"><img src="img/dana.jpg" alt="Dibujo de Dana a toda la pared: un prado con un árbol, flores, niños jugando y un sol" loading="lazy"><figcaption class="cap m"><b>Dana, 13 años</b><span>Los agujeros se cierran y los dibujos se cuelgan. Al tocar su punto, el lugar que Dana desearía que existiera ocupa toda la pared.</span></figcaption></figure>
+</section>
+
+<style>
+.verbs{border-block:1px solid var(--line);padding-block:clamp(48px,7vw,96px)}
+.verbs ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.verbs li b{display:block;font-weight:800;font-size:clamp(28px,3.4vw,46px);letter-spacing:-.03em;line-height:1}
+.verbs li span{display:block;color:var(--mute);margin-top:12px;max-width:24ch}
+.verbs li:last-child b{color:var(--pin)}
+@media(max-width:760px){.verbs ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="verbs m">
+  <p class="small" style="margin-bottom:36px">La mano del público, desde el fondo del aula</p>
+  <ul>
+    <li><b>Iluminar</b><span>La mano es una linterna en los apagones.</span></li>
+    <li><b>Derribar</b><span>Levantarla hacia un dron lo hace caer.</span></li>
+    <li><b>Apagar</b><span>Pasarla por las llamas las extingue.</span></li>
+    <li><b>Abrir</b><span>Tocar el punto amarillo de un dibujo abre su historia.</span></li>
+  </ul>
+</section>
+
+<style>
+.sys{padding-block:clamp(80px,12vw,170px)}
+.chain{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;font-size:clamp(20px,2.4vw,30px);letter-spacing:-.02em;font-weight:500}
+.chain i{font-style:normal;color:var(--mute)}
+.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:48px}
+.shots figure{background:#000;aspect-ratio:16/10;overflow:hidden}
+.shots img{height:100%;object-fit:cover;object-position:left top;filter:grayscale(1) contrast(1.05);opacity:.8;transition:filter .5s,opacity .5s}
+.shots figure:hover img{filter:none;opacity:1}
+.notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:48px;color:var(--mute);font-size:15px}
+.notes b{display:block;color:var(--ink);font-weight:500;margin-bottom:4px}
+@media(max-width:760px){.shots,.notes{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sys m">
+  <p class="small" style="margin-bottom:24px">Sistema en tiempo real · 60 fps</p>
+  <div class="chain">Webcam <i>→</i> MediaPipe <i>→</i> TouchDesigner <i>→</i> Resolume Arena <i>→</i> Proyector</div>
+  <div class="notes">
+    <div><b>MediaPipe</b>Sigue la mano con visión artificial, ajustado para manos pequeñas y lejanas.</div>
+    <div><b>TouchDesigner</b>Ejecuta las escenas y la luz sobre el relieve del corcho y el armario.</div>
+    <div><b>Resolume Arena</b>Recibe la imagen por Spout y la ajusta a la geometría del aula.</div>
+  </div>
+  <div class="shots">
+    <figure><img src="img/touchdesigner.jpg" alt="Red de nodos de TouchDesigner con el seguimiento de mano de MediaPipe" loading="lazy"></figure>
+    <figure><img src="img/resolume.jpg" alt="Composición de Resolume Arena recibiendo la imagen de TouchDesigner" loading="lazy"></figure>
+  </div>
+</section>
+
+<style>
+.cred{border-top:1px solid var(--line);padding-block:48px 64px;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:28px;font-size:14px}
+.cred b{display:block;font-weight:500;margin-bottom:4px}
+.cred span{color:var(--mute)}
+@media(max-width:760px){.cred{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<footer class="cred m">
+  <div><b>Alejandro Osuna Pacheco</b><span>Concepto, dirección, sistema interactivo y videomapping</span></div>
+  <div><b>Herramientas</b><span>TouchDesigner, MediaPipe, Resolume Arena</span></div>
+  <div><b>Dibujos</b><span>Niños y niñas de Gaza, vía Save the Children</span></div>
+  <div><b>Lugar</b><span>Aula de la Facultad de Bellas Artes de Sevilla, 2026</span></div>
+  <div><b><a href="LO_QUE_DIBUJAN_dossier.pdf" style="color:var(--pin)">Dossier en PDF ↓</a></b><span>A4 apaisado</span></div>
+</footer>
+
+<script>
+{
+  const hero=document.getElementById('hero'),dark=document.getElementById('dark'),hint=document.getElementById('hint');
+  const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let tx=.5,ty=.45,x=.5,y=.45,user=false,t0=performance.now(),last=0;
+  const r=()=>Math.max(120,Math.min(hero.clientWidth,hero.clientHeight)*.26);
+  const move=e=>{const b=hero.getBoundingClientRect();const p=e.touches?e.touches[0]:e;tx=(p.clientX-b.left)/b.width;ty=(p.clientY-b.top)/b.height;user=true;last=performance.now();hint.style.opacity=0};
+  hero.addEventListener('pointermove',move);
+  hero.addEventListener('touchmove',move,{passive:true});
+  const loop=now=>{
+    if(!user||now-last>4000){const k=(now-t0)/1000;tx=.5+.34*Math.sin(k*.37);ty=.42+.2*Math.sin(k*.53+1)}
+    x+=(tx-x)*.12;y+=(ty-y)*.12;
+    dark.style.setProperty('--x',(x*100)+'%');dark.style.setProperty('--y',(y*100)+'%');dark.style.setProperty('--r',r()+'px');
+    requestAnimationFrame(loop);
+  };
+  if(!still)requestAnimationFrame(loop);else hint.style.display='none';
+}
+</script>
+</body>
+</html>
