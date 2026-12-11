@@ -65,6 +65,29 @@ img{display:block;width:100%;height:auto}
 
 
 <style>
+.site{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px;padding-bottom:clamp(80px,12vw,170px)}
+.site p{color:var(--mute);max-width:56ch;margin-bottom:1em}
+.site p b{color:var(--ink);font-weight:500}
+.site ul{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;border-top:1px solid var(--line);padding-top:20px;font-size:14px}
+.site li b{display:block;font-weight:500}
+.site li span{color:var(--mute)}
+@media(max-width:760px){.site{grid-template-columns:minmax(0,1fr)}.site ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="site m" id="espacio">
+  <p class="small">El espacio como requisito</p>
+  <div>
+    <p><b>La obra estaba condicionada por un requisito: existir en un aula de la Universidad de Sevilla,</b> sin construir nada ni alterar el espacio. El aula no es un soporte neutro, es el material de partida. Cada superficie se mapeó una a una y la historia se escribió a partir de ellas.</p>
+    <p>Proyectar la guerra en un aula, el lugar donde se supone que un niño está a salvo, es parte del sentido de la obra.</p>
+    <ul>
+      <li><b>Corcho</b><span>El cielo</span></li>
+      <li><b>Pared libre</b><span>Lo que hay detrás: la ciudad</span></li>
+      <li><b>Repisa</b><span>La calle del barrio</span></li>
+      <li><b>Armario, 24 puertas</b><span>Ventanas que se encienden y se apagan</span></li>
+    </ul>
+  </div>
+</section>
+
+<style>
 .res{padding-bottom:clamp(80px,12vw,170px)}
 .res .intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px;margin-bottom:56px}
 .res .intro p{color:var(--mute);max-width:56ch;margin-bottom:1em}
@@ -185,7 +208,7 @@ img{display:block;width:100%;height:auto}
   <div><b>Alejandro Osuna Pacheco</b><span>Concepto, dirección, sistema interactivo y videomapping</span></div>
   <div><b>Herramientas</b><span>TouchDesigner, MediaPipe, Resolume Arena</span></div>
   <div><b>Dibujos</b><span>Niños y niñas de Gaza, vía Save the Children</span></div>
-  <div><b>Lugar</b><span>Aula de la Facultad de Bellas Artes de Sevilla, 2026</span></div>
+  <div><b>Lugar</b><span>Aula de la Universidad de Sevilla (Facultad de Bellas Artes), 2026 · obra site-specific</span></div>
   <div><b><a href="LO_QUE_DIBUJAN_dossier.pdf" style="color:var(--pin)">Dossier en PDF ↓</a></b><span>A4 apaisado</span></div>
 </footer>
 
