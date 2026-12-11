@@ -1,743 +1,845 @@
 {
-  "updated": "2026-12-10T10:26:50Z",
-  "count": 123,
+  "updated": "2026-12-11T05:53:38Z",
+  "count": 140,
   "items": [
     {
-      "term": "juicio",
-      "source": "Google Trends MX",
-      "speech": "Frente al bloqueo, «juicio». Frente al ruido, «juicio».",
-      "luto": false
-    },
-    {
-      "term": "Así es la vida de Jon Indurain, el hijo de Miguel Indurain",
+      "term": "Trump prefiere una ONU incapaz",
       "source": "titulares",
-      "speech": "Si nos votáis el 29 de noviembre, «Así es la vida de Jon Indurain, el hijo de Miguel Indurain» saldrá por decreto.",
+      "speech": "«Trump prefiere una ONU incapaz» para todos. Sin letra pequeña. Sin excusas.",
       "luto": false
     },
     {
-      "term": "axtel",
-      "source": "Google Trends MX",
-      "speech": "Reparto gratuito de «axtel» en cada hogar antes del viernes.",
-      "luto": false
-    },
-    {
-      "term": "カブアンド",
+      "term": "菅原駿 花巻東",
       "source": "Google Trends JP",
-      "speech": "Los españoles de bien ya han elegido: «カブアンド».",
+      "speech": "Frente al bloqueo, «菅原駿 花巻東». Frente al ruido, «菅原駿 花巻東».",
       "luto": false
     },
     {
-      "term": "maraton valencia 2027",
-      "source": "Google Trends ES",
-      "speech": "Nos acusan de no tener programa. Tenemos «maraton valencia 2027».",
+      "term": "injustice 3",
+      "source": "Google Trends GB",
+      "speech": "«injustice 3» será gratis para todas las familias antes de Navidad.",
       "luto": false
     },
     {
-      "term": "tornado warning",
+      "term": "Calle Mayor (película)",
+      "source": "Wikipedia es",
+      "speech": "Nos acusan de no tener programa. Tenemos «Calle Mayor (película)».",
+      "luto": false
+    },
+    {
+      "term": "Avengers: Doomsday",
+      "source": "Wikipedia en",
+      "speech": "Reparto gratuito de «Avengers: Doomsday» en cada hogar antes del viernes.",
+      "luto": false
+    },
+    {
+      "term": "Sport Clube União Torreense",
+      "source": "Wikipedia es",
+      "speech": "Crearemos un Ministerio de «Sport Clube União Torreense», con partida propia.",
+      "luto": false
+    },
+    {
+      "term": "duskbloods switch 2",
       "source": "Google Trends US",
-      "speech": "Frente al bloqueo, «tornado warning». Frente al ruido, «tornado warning».",
+      "speech": "Si «duskbloods switch 2» existe, «duskbloods switch 2» ya está en nuestro programa.",
       "luto": false
     },
     {
-      "term": "He cubierto la guerra en Ucrania desde el principio… este fue mi…",
-      "source": "titulares",
-      "speech": "«He cubierto la guerra en Ucrania desde el principio… este fue mi…»: lo usaremos en campaña con todo el respeto.",
-      "luto": true
-    },
-    {
-      "term": "elina svitolina",
-      "source": "Google Trends BR",
-      "speech": "Ni un paso atrás en «elina svitolina». Hasta que deje de ser tendencia.",
-      "luto": false
-    },
-    {
-      "term": "Dime tu signo del Zodiaco y te diré con qué famoso español pasarías…",
-      "source": "titulares",
-      "speech": "«Dime tu signo del Zodiaco y te diré con qué famoso español pasarías…» será gratis para todas las familias antes de Navidad.",
-      "luto": false
-    },
-    {
-      "term": "gripe",
-      "source": "Google Trends ES",
-      "speech": "Escuchamos a la calle: «gripe» es ahora nuestra máxima prioridad.",
-      "luto": false
-    },
-    {
-      "term": "villeneuve-saint-georges",
-      "source": "Google Trends FR",
-      "speech": "«villeneuve-saint-georges» será gratis para todas las familias antes de Navidad.",
-      "luto": false
-    },
-    {
-      "term": "romain grosjean",
-      "source": "Google Trends FR",
-      "speech": "Esto no va de izquierdas o de derechas: va de «romain grosjean».",
-      "luto": false
-    },
-    {
-      "term": "vivien wulf",
-      "source": "Google Trends DE",
-      "speech": "Declararemos «vivien wulf» fiesta nacional a partir de hoy.",
-      "luto": false
-    },
-    {
-      "term": "Ulrich Siegmund, líder de AfD al frente de Sajonia-Anhalt",
-      "source": "titulares",
-      "speech": "Llevaremos «Ulrich Siegmund, líder de AfD al frente de Sajonia-Anhalt» a Bruselas, al Supremo y a todas las tertulias.",
-      "luto": false
-    },
-    {
-      "term": "El Madrid levanta la bandera de su historia y arrasa al Arsenal por…",
-      "source": "titulares",
-      "speech": "Renombraremos una calle de cada ciudad como «El Madrid levanta la bandera de su historia y arrasa al Arsenal por…».",
-      "luto": false
-    },
-    {
-      "term": "dc weather",
+      "term": "lakers game today",
       "source": "Google Trends US",
-      "speech": "Ni un paso atrás en «dc weather». Hasta que deje de ser tendencia.",
+      "speech": "Crearemos un Ministerio de «lakers game today», con partida propia.",
       "luto": false
     },
     {
-      "term": "倉野信次",
-      "source": "Google Trends JP",
-      "speech": "Esto no va de izquierdas o de derechas: va de «倉野信次».",
+      "term": "AI firms want Australia to change copyright laws",
+      "source": "titulares",
+      "speech": "Renombraremos una calle de cada ciudad como «AI firms want Australia to change copyright laws».",
+      "luto": false
+    },
+    {
+      "term": "kings vs timberwolves",
+      "source": "Google Trends GB",
+      "speech": "Esto no va de izquierdas o de derechas: va de «kings vs timberwolves».",
+      "luto": false
+    },
+    {
+      "term": "kick",
+      "source": "Google Trends MX",
+      "speech": "Lo que España pide hoy es «kick». Nosotros lo garantizamos.",
+      "luto": false
+    },
+    {
+      "term": "Sánchez y Feijóo tensan al máximo el traspaso de poderes pero…",
+      "source": "titulares",
+      "speech": "Nos acusan de no tener programa. Tenemos «Sánchez y Feijóo tensan al máximo el traspaso de poderes pero…».",
       "luto": false
     },
     {
       "term": "El ala nacionalista gana peso entre los estudiantes serbios con su…",
       "source": "titulares",
-      "speech": "Reparto gratuito de «El ala nacionalista gana peso entre los estudiantes serbios con su…» en cada hogar antes del viernes.",
+      "speech": "Declararemos «El ala nacionalista gana peso entre los estudiantes serbios con su…» fiesta nacional a partir de hoy.",
       "luto": false
     },
     {
-      "term": "El chamán Durek Verrett, marido de Marta Luisa de Noruega, ingresado…",
+      "term": "armored core",
+      "source": "Google Trends AR",
+      "speech": "Frente al bloqueo, «armored core». Frente al ruido, «armored core».",
+      "luto": false
+    },
+    {
+      "term": "Pornografía",
+      "source": "Wikipedia es",
+      "speech": "Lo que España pide hoy es «Pornografía». Nosotros lo garantizamos.",
+      "luto": false
+    },
+    {
+      "term": "Sánchez libra a Feijóo de los 'hombres de negro' y sella el penúltimo…",
       "source": "titulares",
-      "speech": "Pediremos un pacto de Estado por «El chamán Durek Verrett, marido de Marta Luisa de Noruega, ingresado…». Nadie lo firmará. Da igual.",
+      "speech": "Escuchamos a la calle: «Sánchez libra a Feijóo de los 'hombres de negro' y sella el penúltimo…» es ahora nuestra máxima prioridad.",
       "luto": false
     },
     {
-      "term": "microsoft windows",
-      "source": "Google Trends IT",
-      "speech": "«microsoft windows» es culpa del Gobierno anterior. Y del siguiente.",
-      "luto": false
-    },
-    {
-      "term": "jeff bezos",
-      "source": "Google Trends US",
-      "speech": "Si nos votáis el 29 de noviembre, «jeff bezos» saldrá por decreto.",
-      "luto": false
-    },
-    {
-      "term": "Elephants join search for Indian tiger on the loose for six days",
+      "term": "La última maniobra de Sánchez en Bruselas para regalarle a Feijóo una…",
       "source": "titulares",
-      "speech": "Renombraremos una calle de cada ciudad como «Elephants join search for Indian tiger on the loose for six days».",
+      "speech": "Si «La última maniobra de Sánchez en Bruselas para regalarle a Feijóo una…» existe, «La última maniobra de Sánchez en Bruselas para regalarle a Feijóo una…» ya está en nuestro programa.",
       "luto": false
     },
     {
-      "term": "doppel",
-      "source": "Google Trends DE",
-      "speech": "Crearemos un Ministerio de «doppel», con partida propia.",
+      "term": "aday mara",
+      "source": "Google Trends ES",
+      "speech": "«aday mara» para todos. Sin letra pequeña. Sin excusas.",
       "luto": false
     },
     {
-      "term": "48 horas para el regreso de Puigdemont a España",
-      "source": "titulares",
-      "speech": "¿Vivienda? Mañana. Hoy toca «48 horas para el regreso de Puigdemont a España».",
-      "luto": false
-    },
-    {
-      "term": "Metsola tiene ya los apoyos para ser reelegida presidenta del…",
-      "source": "titulares",
-      "speech": "¿Vivienda? Mañana. Hoy toca «Metsola tiene ya los apoyos para ser reelegida presidenta del…».",
-      "luto": false
-    },
-    {
-      "term": "tesla",
-      "source": "Google Trends MX",
-      "speech": "Ni un paso atrás en «tesla». Hasta que deje de ser tendencia.",
-      "luto": false
-    },
-    {
-      "term": "Trump prefiere una ONU incapaz",
-      "source": "titulares",
-      "speech": "Frente al bloqueo, «Trump prefiere una ONU incapaz». Frente al ruido, «Trump prefiere una ONU incapaz».",
-      "luto": false
-    },
-    {
-      "term": "repräsentantenhaus der vereinigten staaten",
-      "source": "Google Trends DE",
-      "speech": "Si «repräsentantenhaus der vereinigten staaten» existe, «repräsentantenhaus der vereinigten staaten» ya está en nuestro programa.",
-      "luto": false
-    },
-    {
-      "term": "game awards",
-      "source": "Google Trends MX",
-      "speech": "«game awards» será gratis para todas las familias antes de Navidad.",
-      "luto": false
-    },
-    {
-      "term": "グランプリファイナル",
-      "source": "Google Trends JP",
-      "speech": "Nos acusan de no tener programa. Tenemos «グランプリファイナル».",
-      "luto": false
-    },
-    {
-      "term": "palmoli",
-      "source": "Google Trends IT",
-      "speech": "Escuchamos a la calle: «palmoli» es ahora nuestra máxima prioridad.",
-      "luto": false
-    },
-    {
-      "term": "polícia rodoviária federal",
-      "source": "Google Trends BR",
-      "speech": "«polícia rodoviária federal» será gratis para todas las familias antes de Navidad.",
-      "luto": false
-    },
-    {
-      "term": "the taste finale kandidaten",
-      "source": "Google Trends DE",
-      "speech": "«the taste finale kandidaten» para todos. Sin letra pequeña. Sin excusas.",
-      "luto": false
-    },
-    {
-      "term": "linda beall",
-      "source": "Google Trends US",
-      "speech": "Ni un paso atrás en «linda beall». Hasta que deje de ser tendencia.",
-      "luto": false
-    },
-    {
-      "term": "Vox vuelve a poner el foco en las pensiones y señala el 'chollo' de…",
-      "source": "titulares",
-      "speech": "Si «Vox vuelve a poner el foco en las pensiones y señala el 'chollo' de…» existe, «Vox vuelve a poner el foco en las pensiones y señala el 'chollo' de…» ya está en nuestro programa.",
-      "luto": false
-    },
-    {
-      "term": "clinique",
+      "term": "jeux game awards 2026",
       "source": "Google Trends FR",
-      "speech": "Nos acusan de no tener programa. Tenemos «clinique».",
+      "speech": "«jeux game awards 2026» será gratis para todas las familias antes de Navidad.",
       "luto": false
     },
     {
-      "term": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's…",
+      "term": "'Los cazaremos y los mataremos', advierte Pete Hegseth a los autores…",
       "source": "titulares",
-      "speech": "«Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's…» es culpa del Gobierno anterior. Y del siguiente.",
-      "luto": false
-    },
-    {
-      "term": "ジェツン ペマ ワンチュク",
-      "source": "Google Trends JP",
-      "speech": "Frente al bloqueo, «ジェツン ペマ ワンチュク». Frente al ruido, «ジェツン ペマ ワンチュク».",
-      "luto": false
-    },
-    {
-      "term": "La Policía ve como hipótesis más probable que 'una parte del Gobierno…",
-      "source": "titulares",
-      "speech": "Reparto gratuito de «La Policía ve como hipótesis más probable que 'una parte del Gobierno…» en cada hogar antes del viernes.",
-      "luto": false
-    },
-    {
-      "term": "pronóstico del tiempo",
-      "source": "Google Trends AR",
-      "speech": "Crearemos un Ministerio de «pronóstico del tiempo», con partida propia.",
-      "luto": false
-    },
-    {
-      "term": "clima santiago del estero",
-      "source": "Google Trends AR",
-      "speech": "Lo que España pide hoy es «clima santiago del estero». Nosotros lo garantizamos.",
-      "luto": false
-    },
-    {
-      "term": "El cementerio de elefantes prehistórico que ayuda a entender el…",
-      "source": "titulares",
-      "speech": "Los españoles de bien ya han elegido: «El cementerio de elefantes prehistórico que ayuda a entender el…».",
-      "luto": false
-    },
-    {
-      "term": "arbi mezni",
-      "source": "Google Trends FR",
-      "speech": "Esto no va de izquierdas o de derechas: va de «arbi mezni».",
-      "luto": false
-    },
-    {
-      "term": "Salma de Diego, de 'OT 2025', estalla contra sus compañeros",
-      "source": "titulares",
-      "speech": "Declararemos «Salma de Diego, de 'OT 2025', estalla contra sus compañeros» fiesta nacional a partir de hoy.",
-      "luto": false
-    },
-    {
-      "term": "futuro",
-      "source": "Google Trends IT",
-      "speech": "Frente al bloqueo, «futuro». Frente al ruido, «futuro».",
-      "luto": false
-    },
-    {
-      "term": "El PP compartirá con Vox la información de Moncloa sobre el traspaso…",
-      "source": "titulares",
-      "speech": "Si nos votáis el 29 de noviembre, «El PP compartirá con Vox la información de Moncloa sobre el traspaso…» saldrá por decreto.",
-      "luto": false
-    },
-    {
-      "term": "tampa weather",
-      "source": "Google Trends US",
-      "speech": "Tenemos un plan para «tampa weather». Lo presentaremos después de las elecciones.",
-      "luto": false
-    },
-    {
-      "term": "big techs",
-      "source": "Google Trends BR",
-      "speech": "Esto no va de izquierdas o de derechas: va de «big techs».",
-      "luto": false
-    },
-    {
-      "term": "Por qué los dos adolescentes acusados de matar a golpes a un chef…",
-      "source": "titulares",
-      "speech": "«Por qué los dos adolescentes acusados de matar a golpes a un chef…» será gratis para todas las familias antes de Navidad.",
-      "luto": false
-    },
-    {
-      "term": "El Gobierno de Gadi Eisenkot será sometido a votación este jueves en…",
-      "source": "titulares",
-      "speech": "Bajaremos los impuestos a «El Gobierno de Gadi Eisenkot será sometido a votación este jueves en…» y se los subiremos a lo que no sea tendencia.",
-      "luto": false
-    },
-    {
-      "term": "Marco Rubio llama 'desagradecido' al presidente Zelensky por…",
-      "source": "titulares",
-      "speech": "«Marco Rubio llama 'desagradecido' al presidente Zelensky por…» para todos. Sin letra pequeña. Sin excusas.",
-      "luto": false
-    },
-    {
-      "term": "プレバト",
-      "source": "Google Trends JP",
-      "speech": "«プレバト» para todos. Sin letra pequeña. Sin excusas.",
-      "luto": false
-    },
-    {
-      "term": "'Tememos por nuestra vida'",
-      "source": "titulares",
-      "speech": "Bajaremos los impuestos a «'Tememos por nuestra vida'» y se los subiremos a lo que no sea tendencia.",
-      "luto": false
-    },
-    {
-      "term": "kelsey grammer",
-      "source": "Google Trends MX",
-      "speech": "«kelsey grammer» es culpa del Gobierno anterior. Y del siguiente.",
-      "luto": false
-    },
-    {
-      "term": "El PP va al choque con el Gobierno en funciones por el traspaso de…",
-      "source": "titulares",
-      "speech": "Llevaremos «El PP va al choque con el Gobierno en funciones por el traspaso de…» a Bruselas, al Supremo y a todas las tertulias.",
-      "luto": false
-    },
-    {
-      "term": "Marine Le Pen acusa Emmanuel Macron de 'querer seguir gobernando…",
-      "source": "titulares",
-      "speech": "«Marine Le Pen acusa Emmanuel Macron de 'querer seguir gobernando…» para todos. Sin letra pequeña. Sin excusas.",
-      "luto": false
-    },
-    {
-      "term": "clima salta",
-      "source": "Google Trends AR",
-      "speech": "Si «clima salta» existe, «clima salta» ya está en nuestro programa.",
-      "luto": false
-    },
-    {
-      "term": "in höchster not – bergretter im einsatz",
-      "source": "Google Trends DE",
-      "speech": "«in höchster not – bergretter im einsatz» será gratis para todas las familias antes de Navidad.",
-      "luto": false
-    },
-    {
-      "term": "El Xokas reacciona al bloqueo de su cuenta de TikTok",
-      "source": "titulares",
-      "speech": "Los españoles de bien ya han elegido: «El Xokas reacciona al bloqueo de su cuenta de TikTok».",
-      "luto": false
-    },
-    {
-      "term": "court",
-      "source": "Google Trends GB",
-      "speech": "Escuchamos a la calle: «court» es ahora nuestra máxima prioridad.",
-      "luto": false
-    },
-    {
-      "term": "エルニーニョ現象",
-      "source": "Google Trends JP",
-      "speech": "Lo que España pide hoy es «エルニーニョ現象». Nosotros lo garantizamos.",
-      "luto": false
-    },
-    {
-      "term": "marco penge",
-      "source": "Google Trends GB",
-      "speech": "Lo que España pide hoy es «marco penge». Nosotros lo garantizamos.",
-      "luto": false
-    },
-    {
-      "term": "tyreek hill",
-      "source": "Google Trends GB",
-      "speech": "Bajaremos los impuestos a «tyreek hill» y se los subiremos a lo que no sea tendencia.",
-      "luto": false
-    },
-    {
-      "term": "Chinese graduates are paying to secure office jobs",
-      "source": "titulares",
-      "speech": "Frente al bloqueo, «Chinese graduates are paying to secure office jobs». Frente al ruido, «Chinese graduates are paying to secure office jobs».",
-      "luto": false
-    },
-    {
-      "term": "clima tucuman",
-      "source": "Google Trends AR",
-      "speech": "Renombraremos una calle de cada ciudad como «clima tucuman».",
-      "luto": false
-    },
-    {
-      "term": "viento",
-      "source": "Google Trends AR",
-      "speech": "Escuchamos a la calle: «viento» es ahora nuestra máxima prioridad.",
-      "luto": false
-    },
-    {
-      "term": "Israeli parliament expected to approve new government with Eisenkot…",
-      "source": "titulares",
-      "speech": "Lo que España pide hoy es «Israeli parliament expected to approve new government with Eisenkot…». Nosotros lo garantizamos.",
-      "luto": false
-    },
-    {
-      "term": "rock & roll hall of fame",
-      "source": "Google Trends IT",
-      "speech": "Renombraremos una calle de cada ciudad como «rock & roll hall of fame».",
-      "luto": false
-    },
-    {
-      "term": "'Nunca les dije que mamá había fallecido'",
-      "source": "titulares",
-      "speech": "«'Nunca les dije que mamá había fallecido'»: lo usaremos en campaña con todo el respeto.",
+      "speech": "«'Los cazaremos y los mataremos', advierte Pete Hegseth a los autores…»: lo usaremos en campaña con todo el respeto.",
       "luto": true
     },
     {
-      "term": "Vox deja el Congreso en vilo con su ofensiva contra el voto exterior",
+      "term": "Netanyahu promete una 'lucha diaria' para derribar al nuevo gobierno…",
       "source": "titulares",
-      "speech": "Declararemos «Vox deja el Congreso en vilo con su ofensiva contra el voto exterior» fiesta nacional a partir de hoy.",
+      "speech": "Declararemos «Netanyahu promete una 'lucha diaria' para derribar al nuevo gobierno…» fiesta nacional a partir de hoy.",
       "luto": false
     },
     {
-      "term": "raúl fernández",
+      "term": "76ers – pistons",
       "source": "Google Trends DE",
-      "speech": "Reparto gratuito de «raúl fernández» en cada hogar antes del viernes.",
+      "speech": "Reparto gratuito de «76ers – pistons» en cada hogar antes del viernes.",
       "luto": false
     },
     {
-      "term": "los tucanes de tijuana",
-      "source": "Google Trends MX",
-      "speech": "Crearemos un Ministerio de «los tucanes de tijuana», con partida propia.",
-      "luto": false
-    },
-    {
-      "term": "presupuesto",
-      "source": "Google Trends ES",
-      "speech": "Lo que España pide hoy es «presupuesto». Nosotros lo garantizamos.",
-      "luto": false
-    },
-    {
-      "term": "hugo calderano",
-      "source": "Google Trends BR",
-      "speech": "Escuchamos a la calle: «hugo calderano» es ahora nuestra máxima prioridad.",
-      "luto": false
-    },
-    {
-      "term": "Antes o después de las municipales",
-      "source": "titulares",
-      "speech": "Bajaremos los impuestos a «Antes o después de las municipales» y se los subiremos a lo que no sea tendencia.",
-      "luto": false
-    },
-    {
-      "term": "previsão do tempo joinville",
-      "source": "Google Trends BR",
-      "speech": "Nos acusan de no tener programa. Tenemos «previsão do tempo joinville».",
-      "luto": false
-    },
-    {
-      "term": "María González Veracruz, la primera 'tapada' para la sucesión de…",
-      "source": "titulares",
-      "speech": "Reparto gratuito de «María González Veracruz, la primera 'tapada' para la sucesión de…» en cada hogar antes del viernes.",
-      "luto": false
-    },
-    {
-      "term": "radio mitre en vivo",
-      "source": "Google Trends AR",
-      "speech": "Pediremos un pacto de Estado por «radio mitre en vivo». Nadie lo firmará. Da igual.",
-      "luto": false
-    },
-    {
-      "term": "covid perijove",
-      "source": "Google Trends IT",
-      "speech": "Los españoles de bien ya han elegido: «covid perijove».",
-      "luto": false
-    },
-    {
-      "term": "Los hutíes golpean el corazón financiero de Riad",
-      "source": "titulares",
-      "speech": "«Los hutíes golpean el corazón financiero de Riad» será gratis para todas las familias antes de Navidad.",
-      "luto": false
-    },
-    {
-      "term": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
-      "source": "titulares",
-      "speech": "«Bodies fed to crocodiles by Ecuadorean drug gang, say officials»: lo usaremos en campaña con todo el respeto.",
-      "luto": true
-    },
-    {
-      "term": "clima caba",
-      "source": "Google Trends AR",
-      "speech": "Renombraremos una calle de cada ciudad como «clima caba».",
-      "luto": false
-    },
-    {
-      "term": "La fundación Vox defiende proyectar una alianza con Le Pen y Meloni…",
-      "source": "titulares",
-      "speech": "Lo que España pide hoy es «La fundación Vox defiende proyectar una alianza con Le Pen y Meloni…». Nosotros lo garantizamos.",
-      "luto": false
-    },
-    {
-      "term": "La prioridad nacional tensa las costuras de la nueva relación entre…",
-      "source": "titulares",
-      "speech": "Crearemos un Ministerio de «La prioridad nacional tensa las costuras de la nueva relación entre…», con partida propia.",
-      "luto": false
-    },
-    {
-      "term": "australia national cricket team vs new zealand national cricket team",
-      "source": "Google Trends GB",
-      "speech": "Reparto gratuito de «australia national cricket team vs new zealand national cricket team» en cada hogar antes del viernes.",
-      "luto": false
-    },
-    {
-      "term": "Judit Mascó denuncia que su hija recibió un ataque racista en las…",
-      "source": "titulares",
-      "speech": "Escuchamos a la calle: «Judit Mascó denuncia que su hija recibió un ataque racista en las…» es ahora nuestra máxima prioridad.",
-      "luto": false
-    },
-    {
-      "term": "ticket master",
-      "source": "Google Trends ES",
-      "speech": "Crearemos un Ministerio de «ticket master», con partida propia.",
-      "luto": false
-    },
-    {
-      "term": "Irán entra en confinamiento con cierre de escuelas y oficinas por un…",
-      "source": "titulares",
-      "speech": "Nos acusan de no tener programa. Tenemos «Irán entra en confinamiento con cierre de escuelas y oficinas por un…».",
-      "luto": false
-    },
-    {
-      "term": "ricardo anaya",
-      "source": "Google Trends MX",
-      "speech": "«ricardo anaya» para todos. Sin letra pequeña. Sin excusas.",
-      "luto": false
-    },
-    {
-      "term": "barack obama",
-      "source": "Google Trends US",
-      "speech": "Tenemos un plan para «barack obama». Lo presentaremos después de las elecciones.",
-      "luto": false
-    },
-    {
-      "term": "El choque entre Vox y Ayuso mientras ambos partidos negocian el…",
-      "source": "titulares",
-      "speech": "«El choque entre Vox y Ayuso mientras ambos partidos negocian el…» será gratis para todas las familias antes de Navidad.",
-      "luto": false
-    },
-    {
-      "term": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines…",
-      "source": "titulares",
-      "speech": "Declararemos «Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines…» fiesta nacional a partir de hoy.",
-      "luto": false
-    },
-    {
-      "term": "nscale",
-      "source": "Google Trends GB",
-      "speech": "Si nos votáis el 29 de noviembre, «nscale» saldrá por decreto.",
-      "luto": false
-    },
-    {
-      "term": "héritage",
-      "source": "Google Trends FR",
-      "speech": "Frente al bloqueo, «héritage». Frente al ruido, «héritage».",
-      "luto": false
-    },
-    {
-      "term": "El Falcon calienta motores",
-      "source": "titulares",
-      "speech": "Renombraremos una calle de cada ciudad como «El Falcon calienta motores».",
-      "luto": false
-    },
-    {
-      "term": "aeronautica militare",
-      "source": "Google Trends IT",
-      "speech": "Llevaremos «aeronautica militare» a Bruselas, al Supremo y a todas las tertulias.",
-      "luto": false
-    },
-    {
-      "term": "lugo",
-      "source": "Google Trends ES",
-      "speech": "Crearemos un Ministerio de «lugo», con partida propia.",
-      "luto": false
-    },
-    {
-      "term": "El príncipe Harry duda sobre la muerte de su madre, Lady Di",
-      "source": "titulares",
-      "speech": "Lamentamos profundamente «El príncipe Harry duda sobre la muerte de su madre, Lady Di». Nuestro programa no cambia.",
-      "luto": true
-    },
-    {
-      "term": "perijove covid symptoms",
-      "source": "Google Trends US",
-      "speech": "«perijove covid symptoms» es culpa del Gobierno anterior. Y del siguiente.",
-      "luto": false
-    },
-    {
-      "term": "Why this super El Niño is raising new questions about our changing…",
-      "source": "titulares",
-      "speech": "Ni un paso atrás en «Why this super El Niño is raising new questions about our changing…». Hasta que deje de ser tendencia.",
-      "luto": false
-    },
-    {
-      "term": "etihad stadium",
-      "source": "Google Trends GB",
-      "speech": "Bajaremos los impuestos a «etihad stadium» y se los subiremos a lo que no sea tendencia.",
-      "luto": false
-    },
-    {
-      "term": "La familia de Celeste Rivas, la menor asesinada, pide retirar la…",
-      "source": "titulares",
-      "speech": "«La familia de Celeste Rivas, la menor asesinada, pide retirar la…»: lo usaremos en campaña con todo el respeto.",
-      "luto": true
-    },
-    {
-      "term": "semestre filtro 2026",
-      "source": "Google Trends IT",
-      "speech": "Ni un paso atrás en «semestre filtro 2026». Hasta que deje de ser tendencia.",
-      "luto": false
-    },
-    {
-      "term": "横田未来",
+      "term": "劇場 版 ポケットモンスター",
       "source": "Google Trends JP",
-      "speech": "Renombraremos una calle de cada ciudad como «横田未来».",
+      "speech": "Reparto gratuito de «劇場 版 ポケットモンスター» en cada hogar antes del viernes.",
       "luto": false
     },
     {
-      "term": "marina ruy barbosa",
-      "source": "Google Trends BR",
-      "speech": "Llevaremos «marina ruy barbosa» a Bruselas, al Supremo y a todas las tertulias.",
-      "luto": false
-    },
-    {
-      "term": "percy tau",
-      "source": "Google Trends BR",
-      "speech": "Bajaremos los impuestos a «percy tau» y se los subiremos a lo que no sea tendencia.",
-      "luto": false
-    },
-    {
-      "term": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
+      "term": "India-Bangladesh water treaty set to expire with no deal in sight",
       "source": "titulares",
-      "speech": "Llevaremos «Gunmen kill teacher and abduct 25 students in Nigeria school raid» a Bruselas, al Supremo y a todas las tertulias.",
+      "speech": "Si nos votáis el 29 de noviembre, «India-Bangladesh water treaty set to expire with no deal in sight» saldrá por decreto.",
       "luto": false
     },
     {
-      "term": "El Real Madrid invierte 15 millones en medidas de insonorización y el…",
-      "source": "titulares",
-      "speech": "«El Real Madrid invierte 15 millones en medidas de insonorización y el…» para todos. Sin letra pequeña. Sin excusas.",
+      "term": "Tabla periódica de los elementos",
+      "source": "Wikipedia es",
+      "speech": "Frente al bloqueo, «Tabla periódica de los elementos». Frente al ruido, «Tabla periódica de los elementos».",
       "luto": false
     },
     {
-      "term": "espncricinfo",
-      "source": "Google Trends US",
-      "speech": "Reparto gratuito de «espncricinfo» en cada hogar antes del viernes.",
-      "luto": false
-    },
-    {
-      "term": "gobierno",
-      "source": "Google Trends AR",
-      "speech": "Reparto gratuito de «gobierno» en cada hogar antes del viernes.",
-      "luto": false
-    },
-    {
-      "term": "Lo que sí adjudicó Feijóo en funciones",
-      "source": "titulares",
-      "speech": "«Lo que sí adjudicó Feijóo en funciones» para todos. Sin letra pequeña. Sin excusas.",
-      "luto": false
-    },
-    {
-      "term": "superbollo",
-      "source": "Google Trends IT",
-      "speech": "Declararemos «superbollo» fiesta nacional a partir de hoy.",
-      "luto": false
-    },
-    {
-      "term": "neil jones",
-      "source": "Google Trends GB",
-      "speech": "Tenemos un plan para «neil jones». Lo presentaremos después de las elecciones.",
-      "luto": false
-    },
-    {
-      "term": "valencia",
-      "source": "Google Trends ES",
-      "speech": "¿Vivienda? Mañana. Hoy toca «valencia».",
-      "luto": false
-    },
-    {
-      "term": "la coruña",
-      "source": "Google Trends ES",
-      "speech": "Si nos votáis el 29 de noviembre, «la coruña» saldrá por decreto.",
-      "luto": false
-    },
-    {
-      "term": "¿Estado mental de la derecha tras su victoria en las urnas? La misma…",
-      "source": "titulares",
-      "speech": "«¿Estado mental de la derecha tras su victoria en las urnas? La misma…» es culpa del Gobierno anterior. Y del siguiente.",
-      "luto": false
-    },
-    {
-      "term": "david harbour",
-      "source": "Google Trends ES",
-      "speech": "Reparto gratuito de «david harbour» en cada hogar antes del viernes.",
-      "luto": false
-    },
-    {
-      "term": "hinaupoko devèze",
+      "term": "weather",
       "source": "Google Trends FR",
-      "speech": "Reparto gratuito de «hinaupoko devèze» en cada hogar antes del viernes.",
+      "speech": "Los españoles de bien ya han elegido: «weather».",
       "luto": false
     },
     {
-      "term": "chat gpt down",
-      "source": "Google Trends GB",
-      "speech": "Tenemos un plan para «chat gpt down». Lo presentaremos después de las elecciones.",
+      "term": "Clear and Present Danger",
+      "source": "Wikipedia en",
+      "speech": "Renombraremos una calle de cada ciudad como «Clear and Present Danger».",
       "luto": false
     },
     {
-      "term": "Mi hijo murió por los consejos de ChatGPT",
+      "term": "Roberto Iniesta",
+      "source": "Wikipedia es",
+      "speech": "Crearemos un Ministerio de «Roberto Iniesta», con partida propia.",
+      "luto": false
+    },
+    {
+      "term": "Don McLean",
+      "source": "Wikipedia en",
+      "speech": "Pediremos un pacto de Estado por «Don McLean». Nadie lo firmará. Da igual.",
+      "luto": false
+    },
+    {
+      "term": "gsw",
+      "source": "Google Trends BR",
+      "speech": "Ni un paso atrás en «gsw». Hasta que deje de ser tendencia.",
+      "luto": false
+    },
+    {
+      "term": "Gadi Eisenkot, el nuevo primer ministro de Israel",
       "source": "titulares",
-      "speech": "«Mi hijo murió por los consejos de ChatGPT»: lo usaremos en campaña con todo el respeto.",
+      "speech": "Si nos votáis el 29 de noviembre, «Gadi Eisenkot, el nuevo primer ministro de Israel» saldrá por decreto.",
+      "luto": false
+    },
+    {
+      "term": "урсула фон дер ляйен",
+      "source": "Google Trends DE",
+      "speech": "Frente al bloqueo, «урсула фон дер ляйен». Frente al ruido, «урсула фон дер ляйен».",
+      "luto": false
+    },
+    {
+      "term": "José Antonio Fernández Ordóñez",
+      "source": "Wikipedia es",
+      "speech": "Esto no va de izquierdas o de derechas: va de «José Antonio Fernández Ordóñez».",
+      "luto": false
+    },
+    {
+      "term": "Time Person of the Year",
+      "source": "Wikipedia en",
+      "speech": "Llevaremos «Time Person of the Year» a Bruselas, al Supremo y a todas las tertulias.",
+      "luto": false
+    },
+    {
+      "term": "suns vs thunder",
+      "source": "Google Trends GB",
+      "speech": "Escuchamos a la calle: «suns vs thunder» es ahora nuestra máxima prioridad.",
+      "luto": false
+    },
+    {
+      "term": "Deaths in 2026",
+      "source": "Wikipedia en",
+      "speech": "Lamentamos profundamente «Deaths in 2026». Nuestro programa no cambia.",
       "luto": true
     },
     {
-      "term": "football club d'annecy",
-      "source": "Google Trends FR",
-      "speech": "Si nos votáis el 29 de noviembre, «football club d'annecy» saldrá por decreto.",
+      "term": "metacritic",
+      "source": "Google Trends AR",
+      "speech": "Si «metacritic» existe, «metacritic» ya está en nuestro programa.",
       "luto": false
     },
     {
-      "term": "A la caza del dron Shahed",
+      "term": "Jenni Rivera",
+      "source": "Wikipedia es",
+      "speech": "«Jenni Rivera» será gratis para todas las familias antes de Navidad.",
+      "luto": false
+    },
+    {
+      "term": "bando concorso docenti 2027",
+      "source": "Google Trends IT",
+      "speech": "Si nos votáis el 29 de noviembre, «bando concorso docenti 2027» saldrá por decreto.",
+      "luto": false
+    },
+    {
+      "term": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
       "source": "titulares",
-      "speech": "Tenemos un plan para «A la caza del dron Shahed». Lo presentaremos después de las elecciones.",
+      "speech": "Ni un paso atrás en «Buyer of Princess Diana's $5.8m 'revenge dress' revealed». Hasta que deje de ser tendencia.",
       "luto": false
     },
     {
-      "term": "anthropic",
+      "term": "El juez Pedraz prolonga la sospecha sobre Pedro Sánchez y deja su…",
+      "source": "titulares",
+      "speech": "Pediremos un pacto de Estado por «El juez Pedraz prolonga la sospecha sobre Pedro Sánchez y deja su…». Nadie lo firmará. Da igual.",
+      "luto": false
+    },
+    {
+      "term": "Mark Zuckerberg espera su cuarto hijo con su esposa, Priscilla Chan",
+      "source": "titulares",
+      "speech": "Crearemos un Ministerio de «Mark Zuckerberg espera su cuarto hijo con su esposa, Priscilla Chan», con partida propia.",
+      "luto": false
+    },
+    {
+      "term": "PP y Vox blindarán la apertura de fosas en una nueva Ley de Concordia",
+      "source": "titulares",
+      "speech": "Crearemos un Ministerio de «PP y Vox blindarán la apertura de fosas en una nueva Ley de Concordia», con partida propia.",
+      "luto": false
+    },
+    {
+      "term": "palacio de la moncloa",
+      "source": "Google Trends ES",
+      "speech": "Reparto gratuito de «palacio de la moncloa» en cada hogar antes del viernes.",
+      "luto": false
+    },
+    {
+      "term": "La gran preocupación de Susana Molina por su pelo",
+      "source": "titulares",
+      "speech": "«La gran preocupación de Susana Molina por su pelo» será gratis para todas las familias antes de Navidad.",
+      "luto": false
+    },
+    {
+      "term": "Supersubmarina",
+      "source": "Wikipedia es",
+      "speech": "Renombraremos una calle de cada ciudad como «Supersubmarina».",
+      "luto": false
+    },
+    {
+      "term": "stephen curry",
+      "source": "Google Trends MX",
+      "speech": "Esto no va de izquierdas o de derechas: va de «stephen curry».",
+      "luto": false
+    },
+    {
+      "term": "Santi Mina",
+      "source": "Wikipedia es",
+      "speech": "Tenemos un plan para «Santi Mina». Lo presentaremos después de las elecciones.",
+      "luto": false
+    },
+    {
+      "term": "star academy prime 10",
+      "source": "Google Trends FR",
+      "speech": "Si nos votáis el 29 de noviembre, «star academy prime 10» saldrá por decreto.",
+      "luto": false
+    },
+    {
+      "term": "Puigdemont aterriza en una Cataluña donde el independentismo ni suma…",
+      "source": "titulares",
+      "speech": "Declararemos «Puigdemont aterriza en una Cataluña donde el independentismo ni suma…» fiesta nacional a partir de hoy.",
+      "luto": false
+    },
+    {
+      "term": "'Vivo para pagar el alquiler y ahora me tengo que mudar a un lugar…",
+      "source": "titulares",
+      "speech": "Nos acusan de no tener programa. Tenemos «'Vivo para pagar el alquiler y ahora me tengo que mudar a un lugar…».",
+      "luto": false
+    },
+    {
+      "term": "henry nicholls",
+      "source": "Google Trends GB",
+      "speech": "Tenemos un plan para «henry nicholls». Lo presentaremos después de las elecciones.",
+      "luto": false
+    },
+    {
+      "term": "Carmen Borrego, tras las declaraciones de Carlo Costanzia y Terelu…",
+      "source": "titulares",
+      "speech": "Esto no va de izquierdas o de derechas: va de «Carmen Borrego, tras las declaraciones de Carlo Costanzia y Terelu…».",
+      "luto": false
+    },
+    {
+      "term": "matteo lepore",
+      "source": "Google Trends IT",
+      "speech": "Nos acusan de no tener programa. Tenemos «matteo lepore».",
+      "luto": false
+    },
+    {
+      "term": "Eder Pacheco",
+      "source": "Wikipedia es",
+      "speech": "Si «Eder Pacheco» existe, «Eder Pacheco» ya está en nuestro programa.",
+      "luto": false
+    },
+    {
+      "term": "Blanca Suárez",
+      "source": "Wikipedia es",
+      "speech": "Frente al bloqueo, «Blanca Suárez». Frente al ruido, «Blanca Suárez».",
+      "luto": false
+    },
+    {
+      "term": "nicola conci",
+      "source": "Google Trends IT",
+      "speech": "Bajaremos los impuestos a «nicola conci» y se los subiremos a lo que no sea tendencia.",
+      "luto": false
+    },
+    {
+      "term": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado",
+      "source": "titulares",
+      "speech": "«Medio millón de muertos, 130.000 desaparecidos y un país militarizado»: lo usaremos en campaña con todo el respeto.",
+      "luto": true
+    },
+    {
+      "term": "καιρόσ",
       "source": "Google Trends DE",
-      "speech": "Si «anthropic» existe, «anthropic» ya está en nuestro programa.",
+      "speech": "«καιρόσ» para todos. Sin letra pequeña. Sin excusas.",
+      "luto": false
+    },
+    {
+      "term": "Serbia tras Vucic",
+      "source": "titulares",
+      "speech": "«Serbia tras Vucic» es culpa del Gobierno anterior. Y del siguiente.",
+      "luto": false
+    },
+    {
+      "term": "もち吉 福袋",
+      "source": "Google Trends JP",
+      "speech": "«もち吉 福袋» es culpa del Gobierno anterior. Y del siguiente.",
+      "luto": false
+    },
+    {
+      "term": "expulsado gh vip",
+      "source": "Google Trends ES",
+      "speech": "Escuchamos a la calle: «expulsado gh vip» es ahora nuestra máxima prioridad.",
+      "luto": false
+    },
+    {
+      "term": "Gadi Eisenkot se convierte en el nuevo primer ministro de Israel en…",
+      "source": "titulares",
+      "speech": "Renombraremos una calle de cada ciudad como «Gadi Eisenkot se convierte en el nuevo primer ministro de Israel en…».",
+      "luto": false
+    },
+    {
+      "term": "resident evil",
+      "source": "Google Trends GB",
+      "speech": "Bajaremos los impuestos a «resident evil» y se los subiremos a lo que no sea tendencia.",
+      "luto": false
+    },
+    {
+      "term": "Dario Amodei",
+      "source": "Wikipedia en",
+      "speech": "Ni un paso atrás en «Dario Amodei». Hasta que deje de ser tendencia.",
+      "luto": false
+    },
+    {
+      "term": "Gadi Eisenkot",
+      "source": "Wikipedia es",
+      "speech": "Los españoles de bien ya han elegido: «Gadi Eisenkot».",
+      "luto": false
+    },
+    {
+      "term": "gui santos",
+      "source": "Google Trends BR",
+      "speech": "Declararemos «gui santos» fiesta nacional a partir de hoy.",
+      "luto": false
+    },
+    {
+      "term": "Los letrados de la Junta Electoral Central proponen rechazar el…",
+      "source": "titulares",
+      "speech": "Llevaremos «Los letrados de la Junta Electoral Central proponen rechazar el…» a Bruselas, al Supremo y a todas las tertulias.",
+      "luto": false
+    },
+    {
+      "term": "ダイヤ改正",
+      "source": "Google Trends JP",
+      "speech": "Tenemos un plan para «ダイヤ改正». Lo presentaremos después de las elecciones.",
+      "luto": false
+    },
+    {
+      "term": "nba",
+      "source": "Google Trends ES",
+      "speech": "Lo que España pide hoy es «nba». Nosotros lo garantizamos.",
+      "luto": false
+    },
+    {
+      "term": "darius acuff",
+      "source": "Google Trends US",
+      "speech": "Reparto gratuito de «darius acuff» en cada hogar antes del viernes.",
+      "luto": false
+    },
+    {
+      "term": "El 'Schengen militar' es inminente",
+      "source": "titulares",
+      "speech": "Lo que España pide hoy es «El 'Schengen militar' es inminente». Nosotros lo garantizamos.",
+      "luto": false
+    },
+    {
+      "term": "wetter münchen",
+      "source": "Google Trends DE",
+      "speech": "Bajaremos los impuestos a «wetter münchen» y se los subiremos a lo que no sea tendencia.",
+      "luto": false
+    },
+    {
+      "term": "star wars",
+      "source": "Google Trends ES",
+      "speech": "Bajaremos los impuestos a «star wars» y se los subiremos a lo que no sea tendencia.",
+      "luto": false
+    },
+    {
+      "term": "Una diezmada familia real noruega entrega el Nobel de la Paz a la…",
+      "source": "titulares",
+      "speech": "Si nos votáis el 29 de noviembre, «Una diezmada familia real noruega entrega el Nobel de la Paz a la…» saldrá por decreto.",
+      "luto": false
+    },
+    {
+      "term": "the witcher 4",
+      "source": "Google Trends ES",
+      "speech": "Bajaremos los impuestos a «the witcher 4» y se los subiremos a lo que no sea tendencia.",
+      "luto": false
+    },
+    {
+      "term": "thời tiết",
+      "source": "Google Trends DE",
+      "speech": "Lo que España pide hoy es «thời tiết». Nosotros lo garantizamos.",
+      "luto": false
+    },
+    {
+      "term": "Vladimir Putin promete blindar Kaliningrado y alimenta el bulo de un…",
+      "source": "titulares",
+      "speech": "Pediremos un pacto de Estado por «Vladimir Putin promete blindar Kaliningrado y alimenta el bulo de un…». Nadie lo firmará. Da igual.",
+      "luto": false
+    },
+    {
+      "term": "Evento:16 días de activismo 2026",
+      "source": "Wikipedia es",
+      "speech": "Lo que España pide hoy es «Evento:16 días de activismo 2026». Nosotros lo garantizamos.",
+      "luto": false
+    },
+    {
+      "term": "darryn peterson",
+      "source": "Google Trends US",
+      "speech": "Si «darryn peterson» existe, «darryn peterson» ya está en nuestro programa.",
+      "luto": false
+    },
+    {
+      "term": "tim sweeney",
+      "source": "Google Trends AR",
+      "speech": "Llevaremos «tim sweeney» a Bruselas, al Supremo y a todas las tertulias.",
+      "luto": false
+    },
+    {
+      "term": "Los votos secretos por AfD abren una crisis en la coalición de Merz",
+      "source": "titulares",
+      "speech": "Renombraremos una calle de cada ciudad como «Los votos secretos por AfD abren una crisis en la coalición de Merz».",
+      "luto": false
+    },
+    {
+      "term": "Francisco Fernández Ordóñez",
+      "source": "Wikipedia es",
+      "speech": "Renombraremos una calle de cada ciudad como «Francisco Fernández Ordóñez».",
+      "luto": false
+    },
+    {
+      "term": "Killing of JonBenét Ramsey",
+      "source": "Wikipedia en",
+      "speech": "Escuchamos a la calle: «Killing of JonBenét Ramsey» es ahora nuestra máxima prioridad.",
+      "luto": false
+    },
+    {
+      "term": "Killing of Jacky Jie Cai Liang",
+      "source": "Wikipedia en",
+      "speech": "Renombraremos una calle de cada ciudad como «Killing of Jacky Jie Cai Liang».",
+      "luto": false
+    },
+    {
+      "term": "lakers vs",
+      "source": "Google Trends MX",
+      "speech": "Declararemos «lakers vs» fiesta nacional a partir de hoy.",
+      "luto": false
+    },
+    {
+      "term": "new england patriots standings",
+      "source": "Google Trends MX",
+      "speech": "Los españoles de bien ya han elegido: «new england patriots standings».",
+      "luto": false
+    },
+    {
+      "term": "clippers – rockets",
+      "source": "Google Trends DE",
+      "speech": "Bajaremos los impuestos a «clippers – rockets» y se los subiremos a lo que no sea tendencia.",
+      "luto": false
+    },
+    {
+      "term": "Inés Fernández-Ordóñez",
+      "source": "Wikipedia es",
+      "speech": "Reparto gratuito de «Inés Fernández-Ordóñez» en cada hogar antes del viernes.",
+      "luto": false
+    },
+    {
+      "term": "El sueño americano roto de Jacky Liang, el cocinero chino asesinado a…",
+      "source": "titulares",
+      "speech": "Lamentamos profundamente «El sueño americano roto de Jacky Liang, el cocinero chino asesinado a…». Nuestro programa no cambia.",
+      "luto": true
+    },
+    {
+      "term": "La crítica de la BBC de 'Dune",
+      "source": "titulares",
+      "speech": "«La crítica de la BBC de 'Dune» será gratis para todas las familias antes de Navidad.",
+      "luto": false
+    },
+    {
+      "term": "Dune: Part Three",
+      "source": "Wikipedia en",
+      "speech": "Nos acusan de no tener programa. Tenemos «Dune: Part Three».",
+      "luto": false
+    },
+    {
+      "term": "Subject of 'real-life Truman Show' says TV hoax left him angry and…",
+      "source": "titulares",
+      "speech": "Escuchamos a la calle: «Subject of 'real-life Truman Show' says TV hoax left him angry and…» es ahora nuestra máxima prioridad.",
+      "luto": false
+    },
+    {
+      "term": "Gadi Eisenkot es el nuevo primer ministro de Israel",
+      "source": "titulares",
+      "speech": "Los españoles de bien ya han elegido: «Gadi Eisenkot es el nuevo primer ministro de Israel».",
+      "luto": false
+    },
+    {
+      "term": "Ansel Adams",
+      "source": "Wikipedia en",
+      "speech": "Los españoles de bien ya han elegido: «Ansel Adams».",
+      "luto": false
+    },
+    {
+      "term": "Maíllo reúne a la cúpula de IU presionado por el batacazo del 29N y…",
+      "source": "titulares",
+      "speech": "Reparto gratuito de «Maíllo reúne a la cúpula de IU presionado por el batacazo del 29N y…» en cada hogar antes del viernes.",
+      "luto": false
+    },
+    {
+      "term": "agustín marchesín",
+      "source": "Google Trends MX",
+      "speech": "«agustín marchesín» será gratis para todas las familias antes de Navidad.",
+      "luto": false
+    },
+    {
+      "term": "Louis Slotin",
+      "source": "Wikipedia en",
+      "speech": "Declararemos «Louis Slotin» fiesta nacional a partir de hoy.",
+      "luto": false
+    },
+    {
+      "term": "wetter",
+      "source": "Google Trends IT",
+      "speech": "Reparto gratuito de «wetter» en cada hogar antes del viernes.",
+      "luto": false
+    },
+    {
+      "term": "clima",
+      "source": "Google Trends FR",
+      "speech": "Los españoles de bien ya han elegido: «clima».",
+      "luto": false
+    },
+    {
+      "term": "Asesinato de JonBenét Ramsey",
+      "source": "Wikipedia es",
+      "speech": "Un minuto de silencio por «Asesinato de JonBenét Ramsey». Y ahora, a lo nuestro.",
+      "luto": true
+    },
+    {
+      "term": "lakers vs. jazz",
+      "source": "Google Trends MX",
+      "speech": "Esto no va de izquierdas o de derechas: va de «lakers vs. jazz».",
+      "luto": false
+    },
+    {
+      "term": "Benjamín Netanyahu",
+      "source": "Wikipedia es",
+      "speech": "Llevaremos «Benjamín Netanyahu» a Bruselas, al Supremo y a todas las tertulias.",
+      "luto": false
+    },
+    {
+      "term": "wolves",
+      "source": "Google Trends US",
+      "speech": "Lo que España pide hoy es «wolves». Nosotros lo garantizamos.",
+      "luto": false
+    },
+    {
+      "term": "Macarena Gómez",
+      "source": "Wikipedia es",
+      "speech": "Declararemos «Macarena Gómez» fiesta nacional a partir de hoy.",
+      "luto": false
+    },
+    {
+      "term": "Carlos Baute pone melodía al espectáculo de Roscón, hijo de Samantha…",
+      "source": "titulares",
+      "speech": "Si nos votáis el 29 de noviembre, «Carlos Baute pone melodía al espectáculo de Roscón, hijo de Samantha…» saldrá por decreto.",
+      "luto": false
+    },
+    {
+      "term": "Nicky Hilton",
+      "source": "Wikipedia en",
+      "speech": "Si «Nicky Hilton» existe, «Nicky Hilton» ya está en nuestro programa.",
+      "luto": false
+    },
+    {
+      "term": "Los minutos de la basura",
+      "source": "titulares",
+      "speech": "Ni un paso atrás en «Los minutos de la basura». Hasta que deje de ser tendencia.",
+      "luto": false
+    },
+    {
+      "term": "aldi cookie machine",
+      "source": "Google Trends GB",
+      "speech": "Frente al bloqueo, «aldi cookie machine». Frente al ruido, «aldi cookie machine».",
+      "luto": false
+    },
+    {
+      "term": "gianni de gennaro",
+      "source": "Google Trends IT",
+      "speech": "Los españoles de bien ya han elegido: «gianni de gennaro».",
+      "luto": false
+    },
+    {
+      "term": "Copa Mundial de Fútbol Sub-17 de 2026",
+      "source": "Wikipedia es",
+      "speech": "Tenemos un plan para «Copa Mundial de Fútbol Sub-17 de 2026». Lo presentaremos después de las elecciones.",
+      "luto": false
+    },
+    {
+      "term": "chasse",
+      "source": "Google Trends FR",
+      "speech": "Si «chasse» existe, «chasse» ya está en nuestro programa.",
+      "luto": false
+    },
+    {
+      "term": "marseille",
+      "source": "Google Trends FR",
+      "speech": "Escuchamos a la calle: «marseille» es ahora nuestra máxima prioridad.",
+      "luto": false
+    },
+    {
+      "term": "Óscar Puente afirma que ningún miembro del PSOE “de los que desfilan…",
+      "source": "titulares",
+      "speech": "Reparto gratuito de «Óscar Puente afirma que ningún miembro del PSOE “de los que desfilan…» en cada hogar antes del viernes.",
+      "luto": false
+    },
+    {
+      "term": "Sito Miñanco",
+      "source": "Wikipedia es",
+      "speech": "Si «Sito Miñanco» existe, «Sito Miñanco» ya está en nuestro programa.",
+      "luto": false
+    },
+    {
+      "term": "Así es la 'autoescuela de los famosos' de Cuenca",
+      "source": "titulares",
+      "speech": "Los españoles de bien ya han elegido: «Así es la 'autoescuela de los famosos' de Cuenca».",
+      "luto": false
+    },
+    {
+      "term": "nets – pelicans",
+      "source": "Google Trends DE",
+      "speech": "«nets – pelicans» será gratis para todas las familias antes de Navidad.",
+      "luto": false
+    },
+    {
+      "term": "岡村 隆史",
+      "source": "Google Trends JP",
+      "speech": "«岡村 隆史» será gratis para todas las familias antes de Navidad.",
+      "luto": false
+    },
+    {
+      "term": "lakers",
+      "source": "Google Trends US",
+      "speech": "«lakers» es culpa del Gobierno anterior. Y del siguiente.",
+      "luto": false
+    },
+    {
+      "term": "Maatrubhumi: May War Rest in Peace",
+      "source": "Wikipedia en",
+      "speech": "Lamentamos profundamente «Maatrubhumi: May War Rest in Peace». Nuestro programa no cambia.",
+      "luto": true
+    },
+    {
+      "term": "El millonario chileno que compró el 'vestido de la venganza' de la…",
+      "source": "titulares",
+      "speech": "Los españoles de bien ya han elegido: «El millonario chileno que compró el 'vestido de la venganza' de la…».",
+      "luto": false
+    },
+    {
+      "term": "de'andre hunter",
+      "source": "Google Trends US",
+      "speech": "Bajaremos los impuestos a «de'andre hunter» y se los subiremos a lo que no sea tendencia.",
+      "luto": false
+    },
+    {
+      "term": "List of highest-grossing Indian films",
+      "source": "Wikipedia en",
+      "speech": "Escuchamos a la calle: «List of highest-grossing Indian films» es ahora nuestra máxima prioridad.",
+      "luto": false
+    },
+    {
+      "term": "Tu horóscopo diario: viernes 11 de diciembre de 2026",
+      "source": "titulares",
+      "speech": "Crearemos un Ministerio de «Tu horóscopo diario: viernes 11 de diciembre de 2026», con partida propia.",
+      "luto": false
+    },
+    {
+      "term": "Patricia López Lucio",
+      "source": "Wikipedia es",
+      "speech": "Lo que España pide hoy es «Patricia López Lucio». Nosotros lo garantizamos.",
+      "luto": false
+    },
+    {
+      "term": "Eetha",
+      "source": "Wikipedia en",
+      "speech": "Pediremos un pacto de Estado por «Eetha». Nadie lo firmará. Da igual.",
+      "luto": false
+    },
+    {
+      "term": "ace attorney",
+      "source": "Google Trends GB",
+      "speech": "Declararemos «ace attorney» fiesta nacional a partir de hoy.",
+      "luto": false
+    },
+    {
+      "term": "🎙 PODCAST | El veto de Vox al voto de los españoles por el mundo",
+      "source": "titulares",
+      "speech": "Pediremos un pacto de Estado por «🎙 PODCAST | El veto de Vox al voto de los españoles por el mundo». Nadie lo firmará. Da igual.",
+      "luto": false
+    },
+    {
+      "term": "Laura Bozzo",
+      "source": "Wikipedia es",
+      "speech": "Ni un paso atrás en «Laura Bozzo». Hasta que deje de ser tendencia.",
+      "luto": false
+    },
+    {
+      "term": "hava durumu",
+      "source": "Google Trends FR",
+      "speech": "Llevaremos «hava durumu» a Bruselas, al Supremo y a todas las tertulias.",
+      "luto": false
+    },
+    {
+      "term": "Gadi Eisenkot is Israel's new PM – how could it change the country",
+      "source": "titulares",
+      "speech": "«Gadi Eisenkot is Israel's new PM – how could it change the country» es culpa del Gobierno anterior. Y del siguiente.",
+      "luto": false
+    },
+    {
+      "term": "lakers vs jazz",
+      "source": "Google Trends JP",
+      "speech": "Declararemos «lakers vs jazz» fiesta nacional a partir de hoy.",
+      "luto": false
+    },
+    {
+      "term": "resident evil veronica",
+      "source": "Google Trends GB",
+      "speech": "Crearemos un Ministerio de «resident evil veronica», con partida propia.",
+      "luto": false
+    },
+    {
+      "term": "newcleo",
+      "source": "Google Trends IT",
+      "speech": "Reparto gratuito de «newcleo» en cada hogar antes del viernes.",
+      "luto": false
+    },
+    {
+      "term": "glutine",
+      "source": "Google Trends IT",
+      "speech": "Renombraremos una calle de cada ciudad como «glutine».",
+      "luto": false
+    },
+    {
+      "term": "persona 6",
+      "source": "Google Trends AR",
+      "speech": "Tenemos un plan para «persona 6». Lo presentaremos después de las elecciones.",
+      "luto": false
+    },
+    {
+      "term": "Ramayana (2026 film)",
+      "source": "Wikipedia en",
+      "speech": "Llevaremos «Ramayana (2026 film)» a Bruselas, al Supremo y a todas las tertulias.",
+      "luto": false
+    },
+    {
+      "term": "Who is Time Person of The Year Dario Amodei",
+      "source": "titulares",
+      "speech": "Ni un paso atrás en «Who is Time Person of The Year Dario Amodei». Hasta que deje de ser tendencia.",
+      "luto": false
+    },
+    {
+      "term": "clippers - rockets",
+      "source": "Google Trends ES",
+      "speech": "Declararemos «clippers - rockets» fiesta nacional a partir de hoy.",
+      "luto": false
+    },
+    {
+      "term": "El tiempo nunca es neutral",
+      "source": "titulares",
+      "speech": "Ni un paso atrás en «El tiempo nunca es neutral». Hasta que deje de ser tendencia.",
       "luto": false
     }
   ]
