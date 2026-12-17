@@ -240,6 +240,11 @@ main.amb-page{padding:0}
 .paint{grid-template-columns:repeat(3,minmax(0,1fr))!important}
 .paint figcaption{font-size:12px;line-height:18px}
 @media (max-width:640px){.paint{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+.amb-t .lab{transition:opacity .2s}
+.amb-t:hover .lab,.amb-t:focus-visible .lab{opacity:0}
+.amb-t .ov{background:var(--blue)}
+.amb-t .ov b,.amb-t .lab b{font:700 22px/1.25 var(--serif)!important}
+@media (max-width:640px){.amb-t .ov b,.amb-t .lab b{font-size:19px!important}}
 
 </style>
 </head>
