@@ -237,6 +237,10 @@ main.amb-page{padding:0}
 @media (max-width:860px){.stmt-b{grid-template-columns:minmax(0,1fr)!important;gap:36px!important}.st-lead{font-size:22px!important}}
 @media (max-width:640px){.w-bar{grid-template-columns:auto 1fr auto}.w-bar h1{font-size:19px;line-height:26px}.post{grid-template-columns:56px minmax(0,1fr);gap:16px}.amb-t .lab b{font-size:19px}}
 
+.paint{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.paint figcaption{font-size:12px;line-height:18px}
+@media (max-width:640px){.paint{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+
 </style>
 </head>
 <body>
@@ -297,6 +301,7 @@ var FRAMES={"o-sala-belico":[4,5,1,2],"o-estructura-profunda":[3],"o-lo-que-dibu
   "o-tendencia":[0],"o-td-estudios":[4,1,3,5,7,8],"o-nada-es-sagrado":[0]};
 var FILE={"o-sala-belico":"sala_belico.toe","o-estructura-profunda":"estructura_profunda.unity","o-lo-que-dibujan":"lo_que_dibujan.toe",
   "o-acampada-sol":"sol_26s.blend","o-tendencia":"tendencia.py","o-td-estudios":"estudios.toe","o-manifold-sonoro":"manifold_sonoro.py"};
+var PAINT_YEAR={"o-art-decadencia":"2024","o-art-florencia-1":"2025–26","o-art-florencia-2":"2025–26","o-art-florencia-3":"2025–26"};
 var PAINT=["o-art-decadencia","o-art-florencia-1","o-art-florencia-2","o-art-florencia-3","o-art-pensamiento","o-art-campo","o-art-sin-titulo-multitud"];
 
 var lang="en";
@@ -419,7 +424,8 @@ function renderAbout(){
   var tools=STATE.tools.map(function(e){return '<p class="meta"><span>'+esc(tx(e.k))+'</span>'+esc(tx(e.v))+'</p>'}).join("");
   var others=STATE.contact.filter(function(c){return c!==mail}).map(function(c){return '<a href="'+esc(c.url)+'" target="_blank" rel="noopener">'+esc(c.v)+'</a>'}).join(" · ");
   var paint=PAINT.map(byId).filter(Boolean).map(function(o){var c=capText(o,0)||shortTitle(o);
-    return '<figure><img src="'+esc(o.imgs[0])+'" alt="'+esc(shortTitle(o))+'" loading="lazy"><figcaption><b>'+esc(shortTitle(o))+'</b>'+(o.cm?' · '+o.cm[0]+' × '+o.cm[1]+' cm':'')+'</figcaption></figure>'}).join("");
+    var y=o.year||PAINT_YEAR[o.id]||"";
+    return '<figure><img src="'+esc(o.imgs[0])+'" alt="'+esc(shortTitle(o))+'" loading="lazy"><figcaption><b>'+esc(tx(o.title))+'</b>'+(y?'<br>'+esc(y):'')+'<br>'+esc(tx(o.tech))+(o.cm?'<br>'+o.cm[0]+' × '+o.cm[1]+' cm':'')+'</figcaption></figure>'}).join("");
   p.innerHTML='<div class="col">'+
     
     
