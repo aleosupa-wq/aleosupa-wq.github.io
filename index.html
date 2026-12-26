@@ -462,7 +462,7 @@ function renderAbout(){
     
     '</div><section class="stmt-b" id="statement"><div>'+stmt+'</div><aside class="tools-a">'+tx(STATE.bio).split(/\n\s*\n/).map(function(x){return '<p class="bio-s">'+esc(x)+'</p>'}).join("")+'<p>'+esc(t("contactLine"))+'<a href="'+esc(mail.url)+'">'+esc(mail.v)+'</a>'+(others?'<br>'+others:'')+'</p><h2>'+esc(t("tools"))+'</h2>'+tools+'</aside></section><div class="col">'+
     '<h2>'+esc(t("news"))+'</h2>'+expo+
-    '</div><section class="cv" id="cv"><h2>'+esc(t("cv"))+'</h2><div class="cv-in"><div class="cv-p"><img src="'+esc(STATE.portrait)+'" width="230" height="316" alt="'+esc(L3("Retrato de ","Portrait of ","Ritratto di ")+TITLE)+'"><p><a href="CV-Alejandro-Osuna-Pacheco.pdf" target="_blank" rel="noopener">'+esc(L3("Descargar CV (PDF, en inglés)","Download CV (PDF)","Scarica il CV (PDF, in inglese)"))+'</a></p></div><div>'+cv+'</div></div></section><div class="col col-w">'+
+    '</div><section class="cv" id="cv"><h2>'+esc(t("cv"))+'</h2><div class="cv-in"><div class="cv-p"><img src="'+esc(STATE.portrait)+'" width="230" height="316" alt="'+esc(L3("Retrato de ","Portrait of ","Ritratto di ")+TITLE)+'"></div><div>'+cv+'</div></div></section><div class="col col-w">'+
     
     '<h2>'+esc(t("origin"))+'</h2><p>'+esc(t("originTxt"))+'</p><div class="paint">'+paint+'</div></div>';
   document.title=t("about")+" – "+TITLE;
