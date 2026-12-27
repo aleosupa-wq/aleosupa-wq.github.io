@@ -97,7 +97,7 @@ footer{padding:2rem clamp(1rem,5vw,4.5rem);display:flex;justify-content:space-be
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style></head><body>
 <nav><a class="home" href="../#cyborgs-del-poder">Alejandro Osuna Pacheco · <b>Cyborgs del Poder</b></a>
-<a href="#tx"><span lang="es">Proyecto</span><span lang="en">Project</span></a><a href="#sel"><span lang="es">Personajes</span><span lang="en">Characters</span></a><a href="#juego"><span lang="es">Juego</span><span lang="en">Game</span></a><a href="#inv"><span lang="es">Investigación</span><span lang="en">Research</span></a><a href="#ft"><span lang="es">Ficha</span><span lang="en">Credits</span></a><button id="idi" type="button">EN</button></nav>
+<a href="#tx"><span lang="es">Proyecto</span><span lang="en">Project</span></a><a href="#video"><span lang="es">Vídeo</span><span lang="en">Video</span></a><a href="#sel"><span lang="es">Personajes</span><span lang="en">Characters</span></a><a href="#juego"><span lang="es">Juego</span><span lang="en">Game</span></a><a href="#inv"><span lang="es">Investigación</span><span lang="en">Research</span></a><a href="#ft"><span lang="es">Ficha</span><span lang="en">Credits</span></a><button id="idi" type="button">EN</button></nav>
 
 <section id="hero"><div class="bg"></div><div class="wrap">
  <div class="k"><span lang="es">Videojuego · pantalla y realidad virtual · 2026–2027</span><span lang="en">Video game · screen and virtual reality · 2026–2027</span></div>
@@ -119,6 +119,12 @@ footer{padding:2rem clamp(1rem,5vw,4.5rem);display:flex;justify-content:space-be
  </dl></div>
  <div class="frame" style="aspect-ratio:4/3"><img src="img2/room.webp" alt="" loading="lazy"></div>
 </section>
+
+<section id="video" style="padding-top:0;scroll-margin-top:5rem"><div class="wrap">
+ <div class="k" style="color:var(--y)"><span lang="es">Vídeo</span><span lang="en">Video</span></div>
+ <h2><span lang="es">Dentro <em style="color:var(--y)">del juego</em></span><span lang="en">Inside <em style="color:var(--y)">the game</em></span></h2>
+ <div style="border:1.5px solid #a08cff55;margin-top:2.6rem"><video id="vid" muted loop playsinline controls preload="none" poster="img2/city3.webp" src="video.mp4" aria-label="Cyborgs del Poder, vídeo del juego" style="display:block;width:100%;aspect-ratio:16/9;background:#07060e"></video></div>
+</div></section>
 
 <section id="feat"><div class="wrap"><div class="k" style="color:var(--y)"><span lang="es">Claves de diseño</span><span lang="en">Design pillars</span></div>
  <ul class="feat">
@@ -169,4 +175,5 @@ fi.innerHTML=`<div class="fb"><img src="img2/full_${k}.webp" alt="${esc(x.n)}"><
 <div class="exp"><h4>${T('Lo que hizo en 2026','What they did in 2026 (in Spanish)')}</h4><ol>${x.ev.slice(0,4).map(e=>`<li><time>${esc(e.f.split('-').reverse().join('-'))}</time><div><b>${esc(e.t)}</b>${e.r?`<p>${esc(e.r)}</p>`:''}<small>${esc(e.s)}</small></div></li>`).join('')}</ol></div></div>`}
 document.querySelectorAll('.cd').forEach(c=>c.onclick=()=>sel(c.dataset.k));sel('trump');
 const ms=[...document.querySelectorAll('.mp')],mt=[...document.querySelectorAll('.mt')];function mes(i){ms.forEach(m=>m.hidden=m.dataset.m!=i);mt.forEach(b=>b.setAttribute('aria-pressed',b.dataset.m==i))}mt.forEach(b=>b.onclick=()=>mes(b.dataset.m));mes('11');
+const V=document.getElementById('vid');if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion:reduce)').matches){let mano=false;new IntersectionObserver(e=>{if(e[0].isIntersecting){if(!mano)V.play().catch(()=>{})}else if(!V.paused){V.pause()}},{threshold:.35}).observe(V);V.addEventListener('click',()=>{mano=!V.paused})}
 </script></body></html>
